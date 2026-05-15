@@ -1,0 +1,8 @@
+SALES REPORT
+
+      Product  Price  Units Sold  Revenue
+0      Laptop  60000          59  3540000
+1      Mobile  25000          40  1000000
+2  Headphones   3000          21    63000
+3       Watch   5000          21   105000
+4      Tablet  40000          61  2440000

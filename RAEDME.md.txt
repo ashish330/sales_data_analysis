@@ -1,0 +1,81 @@
+# Sales Data Analysis Dashboard
+
+## Project Overview
+This project is developed using Python libraries:
+- NumPy
+- Pandas
+- Matplotlib
+
+The project analyzes sales data of different products and visualizes insights using graphs.
+
+---
+
+## Features
+- Generate random sales data
+- Calculate total revenue
+- Find top-selling product
+- Analyze average sales
+- Create visual charts
+- Export data to CSV
+- Generate sales report
+
+---
+
+## Technologies Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+
+---
+
+## Project Structure
+
+sales_dashboard/
+│
+├── main.py
+├── data/
+├── charts/
+├── reports/
+└── README.md
+
+---
+
+## Graphs Included
+- Bar Chart
+- Pie Chart
+- Line Graph
+- Histogram
+
+---
+
+## How to Run the Project
+
+### Step 1: Install Libraries
+
+pip install numpy pandas matplotlib
+
+### Step 2: Run Program
+
+python main.py
+
+---
+
+## Output Files
+- sales_data.csv
+- sales_report.txt
+- charts images
+
+---
+
+## Learning Outcomes
+Through this project, I learned:
+- Numerical computing using NumPy
+- Data analysis using Pandas
+- Data visualization using Matplotlib
+- File handling in Python
+
+---
+
+## Author
+Venkat Ashish Mandapaka
